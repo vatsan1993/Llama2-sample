@@ -1,0 +1,21 @@
+# Alternative Installation Options for llama-cpp-python
+# Choose ONE of the following methods:
+
+## Method 1: Install from conda-forge (RECOMMENDED for Windows)
+# This provides pre-compiled binaries and avoids build issues
+!conda install -c conda-forge llama-cpp-python -y
+
+## Method 2: Install CPU-only version (no CUDA, but works without build tools)
+# !pip install llama-cpp-python
+
+## Method 3: Download pre-built wheel manually
+# Visit: https://github.com/abetlen/llama-cpp-python/releases
+# Download the appropriate .whl file for your Python version
+# Then install: !pip install path/to/downloaded/wheel.whl
+
+## Additional packages
+!pip install huggingface_hub numpy
+
+## Verify installation
+import llama_cpp
+print(f"llama-cpp-python version: {llama_cpp.__version__}")
